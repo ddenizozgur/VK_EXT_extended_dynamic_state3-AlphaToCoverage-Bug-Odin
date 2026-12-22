@@ -6,7 +6,7 @@ When binding two different shader pairs inside the **same command buffer** (`no_
 
 https://github.com/KhronosGroup/Vulkan-ExtensionLayer/issues/527
 
-| `ALPHA_TO_COVERAGE_BUG :: true` | `ALPHA_TO_COVERAGE_BUG :: false` |
+| `single cmd buffer` | `separate cmd buffers` |
 |---|---|
 | ![Bug](screenshots/bug.png) | ![Expected](screenshots/expected.png) |
 
